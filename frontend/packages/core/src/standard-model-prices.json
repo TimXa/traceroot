@@ -5,11 +5,11 @@
     "matchPattern": "(?i)^(anthropic[/.]|global\\.anthropic\\.)?claude-fable-5[.-]2(\\[1m\\])?$",
     "provider": "anthropic",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 1e-05,
-      "cacheWrite1h": 1.6e-05
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.00001,
+      "cacheWrite1h": 0.000016
     }
   },
   {
@@ -18,11 +18,11 @@
     "matchPattern": "(?i)^(anthropic\\/|global\\.anthropic\\.)?claude-mythos-5-2(\\[1m\\])?$",
     "provider": "anthropic",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 1e-05,
-      "cacheWrite1h": 1.6e-05
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.00001,
+      "cacheWrite1h": 0.000016
     }
   },
   {
@@ -31,11 +31,11 @@
     "matchPattern": "(?i)^(anthropic[/.]|global\\.anthropic\\.)?claude-fable-5[.-]1(\\[1m\\])?$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 2.5e-07,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 2.5e-7,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -44,11 +44,11 @@
     "matchPattern": "(?i)^(anthropic\\/|global\\.anthropic\\.)?claude-mythos-5-1(\\[1m\\])?$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 2.5e-07,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 2.5e-7,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -57,11 +57,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-fable-5(\\[1m\\])?(-\\d{8})?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-fable-5(-\\d{8})?(-v\\d+:\\d+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -70,11 +70,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?claude-mythos-5(\\[1m\\])?$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -83,11 +83,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?claude-opus-5-fast$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -96,11 +96,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?claude-opus-5-5-fast$",
     "provider": "anthropic",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 4e-07,
-      "cacheWrite": 1e-05,
-      "cacheWrite1h": 1.6e-05
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 4e-7,
+      "cacheWrite": 0.00001,
+      "cacheWrite1h": 0.000016
     }
   },
   {
@@ -109,11 +109,11 @@
     "matchPattern": "(?i)^(anthropic[/.])?claude-opus-5-5$",
     "provider": "anthropic",
     "prices": {
-      "input": 4e-06,
-      "output": 2e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 5e-06,
-      "cacheWrite1h": 8e-06
+      "input": 0.000004,
+      "output": 0.00002,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.000005,
+      "cacheWrite1h": 0.000008
     }
   },
   {
@@ -122,11 +122,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-5(\\[1m\\])?(-(?:\\d{8}|\\d{4}-\\d{2}-\\d{2}))?(@[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-5(-(?:\\d{8}|\\d{4}-\\d{2}-\\d{2}))?(-v\\d+:\\d+)?|claude-5-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "cacheWrite1h": 1e-05
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "cacheWrite1h": 0.00001
     }
   },
   {
@@ -135,11 +135,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?claude-opus-4[.-]8-fast$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05,
-      "cacheWrite1h": 2e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125,
+      "cacheWrite1h": 0.00002
     }
   },
   {
@@ -148,11 +148,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-4[.-]8(\\[1m\\])?(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-4-8(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-8-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "cacheWrite1h": 1e-05
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "cacheWrite1h": 0.00001
     }
   },
   {
@@ -161,11 +161,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?claude-opus-4[.-]7-fast$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-05,
+      "input": 0.00003,
       "output": 0.00015,
-      "cacheRead": 3e-06,
-      "cacheWrite": 3.75e-05,
-      "cacheWrite1h": 6e-05
+      "cacheRead": 0.000003,
+      "cacheWrite": 0.0000375,
+      "cacheWrite1h": 0.00006
     }
   },
   {
@@ -174,11 +174,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-4[.-]7(\\[1m\\])?(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-4-7(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-7-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "cacheWrite1h": 1e-05
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "cacheWrite1h": 0.00001
     }
   },
   {
@@ -187,11 +187,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-4[.-]6(\\[1m\\])?(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-4-6(-[\\d-]+)?(-v\\d+:\\d+)?|global\\.anthropic\\.claude-opus-4-6-v1|claude-4-6-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "cacheWrite1h": 1e-05
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "cacheWrite1h": 0.00001
     }
   },
   {
@@ -200,11 +200,11 @@
     "matchPattern": "(?i)^(anthropic[/.])?claude-sonnet-5-5$",
     "provider": "anthropic",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 1e-07,
-      "cacheWrite": 2.5e-06,
-      "cacheWrite1h": 4e-06
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025,
+      "cacheWrite1h": 0.000004
     }
   },
   {
@@ -213,11 +213,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-sonnet-5(-(?:\\d{8}|\\d{4}-\\d{2}-\\d{2}))?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-sonnet-5(-(?:\\d{8}|\\d{4}-\\d{2}-\\d{2}))?(-v\\d+:\\d+)?|claude-sonnet-5(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 2.5e-06,
-      "cacheWrite1h": 4e-06
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.0000025,
+      "cacheWrite1h": 0.000004
     }
   },
   {
@@ -226,11 +226,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-sonnet-4[.-]6(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-sonnet-4-6(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-6-sonnet(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3.75e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.00000375,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -239,11 +239,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-4[.-]5(\\[1m\\])?(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-4-5(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-5-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "cacheWrite1h": 1e-05
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "cacheWrite1h": 0.00001
     }
   },
   {
@@ -252,11 +252,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-sonnet-4[.-]5(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-sonnet-4-5(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-5-sonnet(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3.75e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.00000375,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -265,11 +265,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-haiku-5[.-]5(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-haiku-5-5(-[\\d-]+)?(-v\\d+:\\d+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-07,
-      "output": 5e-07,
-      "cacheRead": 1e-08,
-      "cacheWrite": 1.25e-07,
-      "cacheWrite1h": 2e-07
+      "input": 1e-7,
+      "output": 5e-7,
+      "cacheRead": 1e-8,
+      "cacheWrite": 1.25e-7,
+      "cacheWrite1h": 2e-7
     }
   },
   {
@@ -278,11 +278,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-haiku-4[.-]5(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-haiku-4-5(-[\\d-]+)?(-v\\d+:\\d+)?|claude-4-5-haiku(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 1e-06,
-      "output": 5e-06,
-      "cacheRead": 1e-07,
-      "cacheWrite": 1.25e-06,
-      "cacheWrite1h": 2e-06
+      "input": 0.000001,
+      "output": 0.000005,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.00000125,
+      "cacheWrite1h": 0.000002
     }
   },
   {
@@ -291,16 +291,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6\\.1-sol)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 1e-07,
-      "cacheWrite": 2.5e-06,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2e-07,
-      "flexInput": 1e-06,
-      "flexOutput": 5e-06,
-      "flexCacheRead": 5e-08
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025,
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2e-7,
+      "flexInput": 0.000001,
+      "flexOutput": 0.000005,
+      "flexCacheRead": 5e-8
     }
   },
   {
@@ -309,13 +309,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6[.-]1-sol-healthcare)$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 1e-07,
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
       "cacheWrite": null,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2e-07
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2e-7
     }
   },
   {
@@ -324,13 +324,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6[.-]2-sol)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 1e-07,
-      "cacheWrite": 2.5e-06,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2e-07
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025,
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2e-7
     }
   },
   {
@@ -339,13 +339,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6[.-]2-sol-healthcare)$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 1e-07,
-      "cacheWrite": 2.5e-06,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2e-07
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 1e-7,
+      "cacheWrite": 0.0000025,
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2e-7
     }
   },
   {
@@ -354,16 +354,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6-sol)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 2.5e-06,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 4e-07,
-      "flexInput": 1e-06,
-      "flexOutput": 5e-06,
-      "flexCacheRead": 1e-07
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.0000025,
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 4e-7,
+      "flexInput": 0.000001,
+      "flexOutput": 0.000005,
+      "flexCacheRead": 1e-7
     }
   },
   {
@@ -372,16 +372,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6-luna)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1e-07,
-      "output": 5e-07,
-      "cacheRead": 1e-08,
-      "cacheWrite": 1.25e-07,
-      "priorityInput": 2e-07,
-      "priorityOutput": 1e-06,
-      "priorityCacheRead": 2e-08,
-      "flexInput": 5e-08,
-      "flexOutput": 2.5e-07,
-      "flexCacheRead": 5e-09
+      "input": 1e-7,
+      "output": 5e-7,
+      "cacheRead": 1e-8,
+      "cacheWrite": 1.25e-7,
+      "priorityInput": 2e-7,
+      "priorityOutput": 0.000001,
+      "priorityCacheRead": 2e-8,
+      "flexInput": 5e-8,
+      "flexOutput": 2.5e-7,
+      "flexCacheRead": 5e-9
     }
   },
   {
@@ -390,16 +390,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-5[.-]6-sol|gpt-5[.-]6)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 3e-05,
-      "cacheRead": 5e-07,
-      "cacheWrite": 6.25e-06,
-      "priorityInput": 1e-05,
-      "priorityOutput": 6e-05,
-      "priorityCacheRead": 1e-06,
-      "flexInput": 2.5e-06,
-      "flexOutput": 1.5e-05,
-      "flexCacheRead": 2.5e-07
+      "input": 0.000005,
+      "output": 0.00003,
+      "cacheRead": 5e-7,
+      "cacheWrite": 0.00000625,
+      "priorityInput": 0.00001,
+      "priorityOutput": 0.00006,
+      "priorityCacheRead": 0.000001,
+      "flexInput": 0.0000025,
+      "flexOutput": 0.000015,
+      "flexCacheRead": 2.5e-7
     }
   },
   {
@@ -408,16 +408,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-5\\.6-terra)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 1.2e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 2.5e-06,
-      "priorityInput": 4e-06,
-      "priorityOutput": 2.4e-05,
-      "priorityCacheRead": 4e-07,
-      "flexInput": 1e-06,
-      "flexOutput": 6e-06,
-      "flexCacheRead": 1e-07
+      "input": 0.000002,
+      "output": 0.000012,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.0000025,
+      "priorityInput": 0.000004,
+      "priorityOutput": 0.000024,
+      "priorityCacheRead": 4e-7,
+      "flexInput": 0.000001,
+      "flexOutput": 0.000006,
+      "flexCacheRead": 1e-7
     }
   },
   {
@@ -426,16 +426,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6[.-]1-terra)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1e-06,
-      "output": 5e-06,
-      "cacheRead": 5e-08,
-      "cacheWrite": 1.25e-06,
-      "priorityInput": 2e-06,
-      "priorityOutput": 1e-05,
-      "priorityCacheRead": 1e-07,
-      "flexInput": 5e-07,
-      "flexOutput": 2.5e-06,
-      "flexCacheRead": 2.5e-08
+      "input": 0.000001,
+      "output": 0.000005,
+      "cacheRead": 5e-8,
+      "cacheWrite": 0.00000125,
+      "priorityInput": 0.000002,
+      "priorityOutput": 0.00001,
+      "priorityCacheRead": 1e-7,
+      "flexInput": 5e-7,
+      "flexOutput": 0.0000025,
+      "flexCacheRead": 2.5e-8
     }
   },
   {
@@ -444,16 +444,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-5\\.6-luna)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-07,
-      "output": 1.2e-06,
-      "cacheRead": 2e-08,
-      "cacheWrite": 2.5e-07,
-      "priorityInput": 4e-07,
-      "priorityOutput": 2.4e-06,
-      "priorityCacheRead": 4e-08,
-      "flexInput": 1e-07,
-      "flexOutput": 6e-07,
-      "flexCacheRead": 1e-08
+      "input": 2e-7,
+      "output": 0.0000012,
+      "cacheRead": 2e-8,
+      "cacheWrite": 2.5e-7,
+      "priorityInput": 4e-7,
+      "priorityOutput": 0.0000024,
+      "priorityCacheRead": 4e-8,
+      "flexInput": 1e-7,
+      "flexOutput": 6e-7,
+      "flexCacheRead": 1e-8
     }
   },
   {
@@ -462,10 +462,10 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-5\\.6-cyber)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-05,
-      "output": 7.5e-05,
-      "cacheRead": 1.25e-06,
-      "cacheWrite": 1.5625e-05
+      "input": 0.0000125,
+      "output": 0.000075,
+      "cacheRead": 0.00000125,
+      "cacheWrite": 0.000015625
     }
   },
   {
@@ -474,10 +474,10 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6-cyber)$",
     "provider": "openai",
     "prices": {
-      "input": 2e-05,
+      "input": 0.00002,
       "output": 0.0001,
-      "cacheRead": 2e-06,
-      "cacheWrite": 2.5e-05
+      "cacheRead": 0.000002,
+      "cacheWrite": 0.000025
     }
   },
   {
@@ -486,16 +486,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6-astra)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05,
-      "priorityInput": 2e-05,
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125,
+      "priorityInput": 0.00002,
       "priorityOutput": 0.0001,
-      "priorityCacheRead": 2e-06,
-      "flexInput": 5e-06,
-      "flexOutput": 2.5e-05,
-      "flexCacheRead": 5e-07
+      "priorityCacheRead": 0.000002,
+      "flexInput": 0.000005,
+      "flexOutput": 0.000025,
+      "flexCacheRead": 5e-7
     }
   },
   {
@@ -504,10 +504,10 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6-rosalind)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
-      "cacheWrite": 1.25e-05
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
+      "cacheWrite": 0.0000125
     }
   },
   {
@@ -516,9 +516,9 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-rosalind-research)$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
       "cacheWrite": null
     }
   },
@@ -528,9 +528,9 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-rosalind-discovery)$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 2.5e-05,
-      "cacheRead": 5e-07,
+      "input": 0.000005,
+      "output": 0.000025,
+      "cacheRead": 5e-7,
       "cacheWrite": null
     }
   },
@@ -540,9 +540,9 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6-astra-law)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
       "cacheWrite": null
     }
   },
@@ -552,13 +552,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6-astra-healthcare)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 5e-05,
-      "cacheRead": 1e-06,
+      "input": 0.00001,
+      "output": 0.00005,
+      "cacheRead": 0.000001,
       "cacheWrite": null,
-      "priorityInput": 2e-05,
+      "priorityInput": 0.00002,
       "priorityOutput": 0.0001,
-      "priorityCacheRead": 2e-06
+      "priorityCacheRead": 0.000002
     }
   },
   {
@@ -567,13 +567,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/|global\\.openai\\.)?(gpt-6[.-]2-astra)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 4e-07,
-      "cacheWrite": 1e-05,
-      "priorityInput": 1.6e-05,
-      "priorityOutput": 8e-05,
-      "priorityCacheRead": 8e-07
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 4e-7,
+      "cacheWrite": 0.00001,
+      "priorityInput": 0.000016,
+      "priorityOutput": 0.00008,
+      "priorityCacheRead": 8e-7
     }
   },
   {
@@ -582,10 +582,10 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6[.-]2-astra-law)$",
     "provider": "openai",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 4e-07,
-      "cacheWrite": 1e-05
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 4e-7,
+      "cacheWrite": 0.00001
     }
   },
   {
@@ -594,13 +594,13 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-6[.-]2-astra-healthcare)$",
     "provider": "openai",
     "prices": {
-      "input": 8e-06,
-      "output": 4e-05,
-      "cacheRead": 4e-07,
-      "cacheWrite": 1e-05,
-      "priorityInput": 1.6e-05,
-      "priorityOutput": 8e-05,
-      "priorityCacheRead": 8e-07
+      "input": 0.000008,
+      "output": 0.00004,
+      "cacheRead": 4e-7,
+      "cacheWrite": 0.00001,
+      "priorityInput": 0.000016,
+      "priorityOutput": 0.00008,
+      "priorityCacheRead": 8e-7
     }
   },
   {
@@ -609,16 +609,16 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-5[.-]5)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 3e-05,
-      "cacheRead": 5e-07,
+      "input": 0.000005,
+      "output": 0.00003,
+      "cacheRead": 5e-7,
       "cacheWrite": null,
-      "priorityInput": 1.25e-05,
-      "priorityOutput": 7.5e-05,
-      "priorityCacheRead": 1.25e-06,
-      "flexInput": 2.5e-06,
-      "flexOutput": 1.5e-05,
-      "flexCacheRead": 2.5e-07
+      "priorityInput": 0.0000125,
+      "priorityOutput": 0.000075,
+      "priorityCacheRead": 0.00000125,
+      "flexInput": 0.0000025,
+      "flexOutput": 0.000015,
+      "flexCacheRead": 2.5e-7
     }
   },
   {
@@ -627,12 +627,12 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-5\\.5-pro)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 3e-05,
+      "input": 0.00003,
       "output": 0.00018,
       "cacheRead": null,
       "cacheWrite": null,
-      "flexInput": 1.5e-05,
-      "flexOutput": 9e-05
+      "flexInput": 0.000015,
+      "flexOutput": 0.00009
     }
   },
   {
@@ -641,9 +641,9 @@
     "matchPattern": "(?i)^(openai\\/|azure\\/)?(gpt-5[.-]5-cyber-preview)$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-05,
-      "output": 7.5e-05,
-      "cacheRead": 1.25e-06,
+      "input": 0.0000125,
+      "output": 0.000075,
+      "cacheRead": 0.00000125,
       "cacheWrite": null
     }
   },
@@ -653,16 +653,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5[.-]4)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2.5e-06,
-      "output": 1.5e-05,
-      "cacheRead": 2.5e-07,
+      "input": 0.0000025,
+      "output": 0.000015,
+      "cacheRead": 2.5e-7,
       "cacheWrite": null,
-      "priorityInput": 5e-06,
-      "priorityOutput": 3e-05,
-      "priorityCacheRead": 5e-07,
-      "flexInput": 1.25e-06,
-      "flexOutput": 7.5e-06,
-      "flexCacheRead": 1.3e-07
+      "priorityInput": 0.000005,
+      "priorityOutput": 0.00003,
+      "priorityCacheRead": 5e-7,
+      "flexInput": 0.00000125,
+      "flexOutput": 0.0000075,
+      "flexCacheRead": 1.3e-7
     }
   },
   {
@@ -671,16 +671,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.4-mini)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 7.5e-07,
-      "output": 4.5e-06,
-      "cacheRead": 7.5e-08,
+      "input": 7.5e-7,
+      "output": 0.0000045,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null,
-      "priorityInput": 1.5e-06,
-      "priorityOutput": 9e-06,
-      "priorityCacheRead": 1.5e-07,
-      "flexInput": 3.75e-07,
-      "flexOutput": 2.25e-06,
-      "flexCacheRead": 3.75e-08
+      "priorityInput": 0.0000015,
+      "priorityOutput": 0.000009,
+      "priorityCacheRead": 1.5e-7,
+      "flexInput": 3.75e-7,
+      "flexOutput": 0.00000225,
+      "flexCacheRead": 3.75e-8
     }
   },
   {
@@ -689,13 +689,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.4-nano)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-07,
-      "output": 1.25e-06,
-      "cacheRead": 2e-08,
+      "input": 2e-7,
+      "output": 0.00000125,
+      "cacheRead": 2e-8,
       "cacheWrite": null,
-      "flexInput": 1e-07,
-      "flexOutput": 6.25e-07,
-      "flexCacheRead": 1e-08
+      "flexInput": 1e-7,
+      "flexOutput": 6.25e-7,
+      "flexCacheRead": 1e-8
     }
   },
   {
@@ -704,12 +704,12 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.4-pro)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 3e-05,
+      "input": 0.00003,
       "output": 0.00018,
       "cacheRead": null,
       "cacheWrite": null,
-      "flexInput": 1.5e-05,
-      "flexOutput": 9e-05
+      "flexInput": 0.000015,
+      "flexOutput": 0.00009
     }
   },
   {
@@ -718,16 +718,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5[.-]2)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.75e-06,
-      "output": 1.4e-05,
-      "cacheRead": 1.75e-07,
+      "input": 0.00000175,
+      "output": 0.000014,
+      "cacheRead": 1.75e-7,
       "cacheWrite": null,
-      "priorityInput": 3.5e-06,
-      "priorityOutput": 2.8e-05,
-      "priorityCacheRead": 3.5e-07,
-      "flexInput": 8.75e-07,
-      "flexOutput": 7e-06,
-      "flexCacheRead": 8.75e-08
+      "priorityInput": 0.0000035,
+      "priorityOutput": 0.000028,
+      "priorityCacheRead": 3.5e-7,
+      "flexInput": 8.75e-7,
+      "flexOutput": 0.000007,
+      "flexCacheRead": 8.75e-8
     }
   },
   {
@@ -736,7 +736,7 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.2-pro)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2.1e-05,
+      "input": 0.000021,
       "output": 0.000168,
       "cacheRead": null,
       "cacheWrite": null
@@ -748,16 +748,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5[.-]1)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null,
-      "priorityInput": 2.5e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2.5e-07,
-      "flexInput": 6.25e-07,
-      "flexOutput": 5e-06,
-      "flexCacheRead": 6.25e-08
+      "priorityInput": 0.0000025,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2.5e-7,
+      "flexInput": 6.25e-7,
+      "flexOutput": 0.000005,
+      "flexCacheRead": 6.25e-8
     }
   },
   {
@@ -766,9 +766,9 @@
     "matchPattern": "(?i)^(openai\\/)?chat-latest$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 3e-05,
-      "cacheRead": 5e-07,
+      "input": 0.000005,
+      "output": 0.00003,
+      "cacheRead": 5e-7,
       "cacheWrite": null
     }
   },
@@ -778,16 +778,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5)(-\\d{4}-\\d{2}-\\d{2})?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null,
-      "priorityInput": 2.5e-06,
-      "priorityOutput": 2e-05,
-      "priorityCacheRead": 2.5e-07,
-      "flexInput": 6.25e-07,
-      "flexOutput": 5e-06,
-      "flexCacheRead": 6.25e-08
+      "priorityInput": 0.0000025,
+      "priorityOutput": 0.00002,
+      "priorityCacheRead": 2.5e-7,
+      "flexInput": 6.25e-7,
+      "flexOutput": 0.000005,
+      "flexCacheRead": 6.25e-8
     }
   },
   {
@@ -796,9 +796,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5-search-api)(-\\d{4}-\\d{2}-\\d{2})?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null
     }
   },
@@ -808,16 +808,16 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5-mini)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2.5e-07,
-      "output": 2e-06,
-      "cacheRead": 2.5e-08,
+      "input": 2.5e-7,
+      "output": 0.000002,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null,
-      "priorityInput": 4.5e-07,
-      "priorityOutput": 3.6e-06,
-      "priorityCacheRead": 4.5e-08,
-      "flexInput": 1.25e-07,
-      "flexOutput": 1e-06,
-      "flexCacheRead": 1.25e-08
+      "priorityInput": 4.5e-7,
+      "priorityOutput": 0.0000036,
+      "priorityCacheRead": 4.5e-8,
+      "flexInput": 1.25e-7,
+      "flexOutput": 0.000001,
+      "flexCacheRead": 1.25e-8
     }
   },
   {
@@ -826,13 +826,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5-nano)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 5e-08,
-      "output": 4e-07,
-      "cacheRead": 5e-09,
+      "input": 5e-8,
+      "output": 4e-7,
+      "cacheRead": 5e-9,
       "cacheWrite": null,
-      "flexInput": 2.5e-08,
-      "flexOutput": 2e-07,
-      "flexCacheRead": 2.5e-09
+      "flexInput": 2.5e-8,
+      "flexOutput": 2e-7,
+      "flexCacheRead": 2.5e-9
     }
   },
   {
@@ -841,7 +841,7 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5-pro)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-05,
+      "input": 0.000015,
       "output": 0.00012,
       "cacheRead": null,
       "cacheWrite": null
@@ -853,8 +853,8 @@
     "matchPattern": "(?i)^(openai\\/)?o3-pro(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-05,
-      "output": 8e-05,
+      "input": 0.00002,
+      "output": 0.00008,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -865,16 +865,16 @@
     "matchPattern": "(?i)^(openai\\/)?o3(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 8e-06,
-      "cacheRead": 5e-07,
+      "input": 0.000002,
+      "output": 0.000008,
+      "cacheRead": 5e-7,
       "cacheWrite": null,
-      "priorityInput": 3.5e-06,
-      "priorityOutput": 1.4e-05,
-      "priorityCacheRead": 8.75e-07,
-      "flexInput": 1e-06,
-      "flexOutput": 4e-06,
-      "flexCacheRead": 2.5e-07
+      "priorityInput": 0.0000035,
+      "priorityOutput": 0.000014,
+      "priorityCacheRead": 8.75e-7,
+      "flexInput": 0.000001,
+      "flexOutput": 0.000004,
+      "flexCacheRead": 2.5e-7
     }
   },
   {
@@ -883,16 +883,16 @@
     "matchPattern": "(?i)^(openai\\/)?o4-mini(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.1e-06,
-      "output": 4.4e-06,
-      "cacheRead": 2.75e-07,
+      "input": 0.0000011,
+      "output": 0.0000044,
+      "cacheRead": 2.75e-7,
       "cacheWrite": null,
-      "priorityInput": 2e-06,
-      "priorityOutput": 8e-06,
-      "priorityCacheRead": 5e-07,
-      "flexInput": 5.5e-07,
-      "flexOutput": 2.2e-06,
-      "flexCacheRead": 1.38e-07
+      "priorityInput": 0.000002,
+      "priorityOutput": 0.000008,
+      "priorityCacheRead": 5e-7,
+      "flexInput": 5.5e-7,
+      "flexOutput": 0.0000022,
+      "flexCacheRead": 1.38e-7
     }
   },
   {
@@ -901,13 +901,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4o)(?!-2024-05-13)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2.5e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-06,
+      "input": 0.0000025,
+      "output": 0.00001,
+      "cacheRead": 0.00000125,
       "cacheWrite": null,
-      "priorityInput": 4.25e-06,
-      "priorityOutput": 1.7e-05,
-      "priorityCacheRead": 2.125e-06
+      "priorityInput": 0.00000425,
+      "priorityOutput": 0.000017,
+      "priorityCacheRead": 0.000002125
     }
   },
   {
@@ -916,12 +916,12 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4o-2024-05-13)$",
     "provider": "openai",
     "prices": {
-      "input": 5e-06,
-      "output": 1.5e-05,
+      "input": 0.000005,
+      "output": 0.000015,
       "cacheRead": null,
       "cacheWrite": null,
-      "priorityInput": 8.75e-06,
-      "priorityOutput": 2.625e-05
+      "priorityInput": 0.00000875,
+      "priorityOutput": 0.00002625
     }
   },
   {
@@ -930,13 +930,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4o-mini)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-07,
-      "output": 6e-07,
-      "cacheRead": 7.5e-08,
+      "input": 1.5e-7,
+      "output": 6e-7,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null,
-      "priorityInput": 2.5e-07,
-      "priorityOutput": 1e-06,
-      "priorityCacheRead": 1.25e-07
+      "priorityInput": 2.5e-7,
+      "priorityOutput": 0.000001,
+      "priorityCacheRead": 1.25e-7
     }
   },
   {
@@ -945,9 +945,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4\\.5-preview)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 7.5e-05,
+      "input": 0.000075,
       "output": 0.00015,
-      "cacheRead": 3.75e-05,
+      "cacheRead": 0.0000375,
       "cacheWrite": null
     }
   },
@@ -957,13 +957,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4[.-]1)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 8e-06,
-      "cacheRead": 5e-07,
+      "input": 0.000002,
+      "output": 0.000008,
+      "cacheRead": 5e-7,
       "cacheWrite": null,
-      "priorityInput": 3.5e-06,
-      "priorityOutput": 1.4e-05,
-      "priorityCacheRead": 8.75e-07
+      "priorityInput": 0.0000035,
+      "priorityOutput": 0.000014,
+      "priorityCacheRead": 8.75e-7
     }
   },
   {
@@ -972,13 +972,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4\\.1-mini)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 4e-07,
-      "output": 1.6e-06,
-      "cacheRead": 1e-07,
+      "input": 4e-7,
+      "output": 0.0000016,
+      "cacheRead": 1e-7,
       "cacheWrite": null,
-      "priorityInput": 7e-07,
-      "priorityOutput": 2.8e-06,
-      "priorityCacheRead": 1.75e-07
+      "priorityInput": 7e-7,
+      "priorityOutput": 0.0000028,
+      "priorityCacheRead": 1.75e-7
     }
   },
   {
@@ -987,13 +987,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4\\.1-nano)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1e-07,
-      "output": 4e-07,
-      "cacheRead": 2.5e-08,
+      "input": 1e-7,
+      "output": 4e-7,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null,
-      "priorityInput": 2e-07,
-      "priorityOutput": 8e-07,
-      "priorityCacheRead": 5e-08
+      "priorityInput": 2e-7,
+      "priorityOutput": 8e-7,
+      "priorityCacheRead": 5e-8
     }
   },
   {
@@ -1002,8 +1002,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4-turbo)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 3e-05,
+      "input": 0.00001,
+      "output": 0.00003,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1014,8 +1014,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4-0125-preview)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 3e-05,
+      "input": 0.00001,
+      "output": 0.00003,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1026,8 +1026,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4-1106-preview)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 3e-05,
+      "input": 0.00001,
+      "output": 0.00003,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1038,8 +1038,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4-1106-vision-preview)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-05,
-      "output": 3e-05,
+      "input": 0.00001,
+      "output": 0.00003,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1050,8 +1050,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4)(-\\d{4})?$",
     "provider": "openai",
     "prices": {
-      "input": 3e-05,
-      "output": 6e-05,
+      "input": 0.00003,
+      "output": 0.00006,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1062,7 +1062,7 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-4-32k)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 6e-05,
+      "input": 0.00006,
       "output": 0.00012,
       "cacheRead": null,
       "cacheWrite": null
@@ -1074,8 +1074,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-turbo)(-0125)?$",
     "provider": "openai",
     "prices": {
-      "input": 5e-07,
-      "output": 1.5e-06,
+      "input": 5e-7,
+      "output": 0.0000015,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1086,8 +1086,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-turbo-1106)$",
     "provider": "openai",
     "prices": {
-      "input": 1e-06,
-      "output": 2e-06,
+      "input": 0.000001,
+      "output": 0.000002,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1098,8 +1098,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-turbo-0613)$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-06,
-      "output": 2e-06,
+      "input": 0.0000015,
+      "output": 0.000002,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1110,8 +1110,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-0301)$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-06,
-      "output": 2e-06,
+      "input": 0.0000015,
+      "output": 0.000002,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1122,8 +1122,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-turbo-instruct)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-06,
-      "output": 2e-06,
+      "input": 0.0000015,
+      "output": 0.000002,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1134,8 +1134,8 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-3\\.5-turbo-16k-0613)$",
     "provider": "openai",
     "prices": {
-      "input": 3e-06,
-      "output": 4e-06,
+      "input": 0.000003,
+      "output": 0.000004,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1146,8 +1146,8 @@
     "matchPattern": "(?i)^(openai\\/)?(davinci-002)$",
     "provider": "openai",
     "prices": {
-      "input": 2e-06,
-      "output": 2e-06,
+      "input": 0.000002,
+      "output": 0.000002,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1158,8 +1158,8 @@
     "matchPattern": "(?i)^(openai\\/)?(babbage-002)$",
     "provider": "openai",
     "prices": {
-      "input": 4e-07,
-      "output": 4e-07,
+      "input": 4e-7,
+      "output": 4e-7,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1170,9 +1170,9 @@
     "matchPattern": "(?i)^(openai\\/)?o1(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.5e-05,
-      "output": 6e-05,
-      "cacheRead": 7.5e-06,
+      "input": 0.000015,
+      "output": 0.00006,
+      "cacheRead": 0.0000075,
       "cacheWrite": null
     }
   },
@@ -1194,9 +1194,9 @@
     "matchPattern": "(?i)^(openai\\/)?o1-mini(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.1e-06,
-      "output": 4.4e-06,
-      "cacheRead": 5.5e-07,
+      "input": 0.0000011,
+      "output": 0.0000044,
+      "cacheRead": 5.5e-7,
       "cacheWrite": null
     }
   },
@@ -1206,9 +1206,9 @@
     "matchPattern": "(?i)^(openai\\/)?o3-mini(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.1e-06,
-      "output": 4.4e-06,
-      "cacheRead": 5.5e-07,
+      "input": 0.0000011,
+      "output": 0.0000044,
+      "cacheRead": 5.5e-7,
       "cacheWrite": null
     }
   },
@@ -1218,11 +1218,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-3[.-]5-sonnet(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-3-5-sonnet(-[\\d-]+)?(-v\\d+:\\d+)?|claude-3-5-sonnet(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3.75e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.00000375,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -1231,11 +1231,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-3[.-]5-haiku(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-3-5-haiku(-[\\d-]+)?(-v\\d+:\\d+)?|claude-3-5-haiku(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 8e-07,
-      "output": 4e-06,
-      "cacheRead": 8e-08,
-      "cacheWrite": 1e-06,
-      "cacheWrite1h": 1.6e-06
+      "input": 8e-7,
+      "output": 0.000004,
+      "cacheRead": 8e-8,
+      "cacheWrite": 0.000001,
+      "cacheWrite1h": 0.0000016
     }
   },
   {
@@ -1244,11 +1244,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-3-opus(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-3-opus(-[\\d-]+)?(-v\\d+:\\d+)?|claude-3-opus(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 1.5e-05,
-      "output": 7.5e-05,
-      "cacheRead": 1.5e-06,
-      "cacheWrite": 1.875e-05,
-      "cacheWrite1h": 3e-05
+      "input": 0.000015,
+      "output": 0.000075,
+      "cacheRead": 0.0000015,
+      "cacheWrite": 0.00001875,
+      "cacheWrite1h": 0.00003
     }
   },
   {
@@ -1257,11 +1257,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-3-sonnet(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-3-sonnet(-[\\d-]+)?(-v\\d+:\\d+)?|claude-3-sonnet(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3.75e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.00000375,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -1270,11 +1270,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-3-haiku(-[\\d-]+)?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-3-haiku(-[\\d-]+)?(-v\\d+:\\d+)?|claude-3-haiku(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 2.5e-07,
-      "output": 1.25e-06,
-      "cacheRead": 3e-08,
-      "cacheWrite": 3e-07,
-      "cacheWrite1h": 5e-07
+      "input": 2.5e-7,
+      "output": 0.00000125,
+      "cacheRead": 3e-8,
+      "cacheWrite": 3e-7,
+      "cacheWrite1h": 5e-7
     }
   },
   {
@@ -1283,11 +1283,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-sonnet-4(-0|-\\d{8})?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-sonnet-4(-\\d{8})?(-v\\d+:\\d+)?|claude-4-sonnet(@[\\d-]+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3.75e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.00000375,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -1296,11 +1296,11 @@
     "matchPattern": "(?i)^(anthropic\\/)?(claude-opus-4[.-]1(-\\d{8})?(@\\d{8})?|(eu\\.|us\\.|apac\\.|global\\.|jp\\.|au\\.|in\\.)?anthropic\\.claude-opus-4-1(-\\d{8})?(-v\\d+:\\d+)?)$",
     "provider": "anthropic",
     "prices": {
-      "input": 1.5e-05,
-      "output": 7.5e-05,
-      "cacheRead": 1.5e-06,
-      "cacheWrite": 1.875e-05,
-      "cacheWrite1h": 3e-05
+      "input": 0.000015,
+      "output": 0.000075,
+      "cacheRead": 0.0000015,
+      "cacheWrite": 0.00001875,
+      "cacheWrite1h": 0.00003
     }
   },
   {
@@ -1309,9 +1309,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5-codex)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null
     }
   },
@@ -1321,9 +1321,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.1-codex)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null
     }
   },
@@ -1333,9 +1333,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.1-codex-max)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null
     }
   },
@@ -1345,9 +1345,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.1-codex-mini)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 2.5e-07,
-      "output": 2e-06,
-      "cacheRead": 2.5e-08,
+      "input": 2.5e-7,
+      "output": 0.000002,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null
     }
   },
@@ -1357,9 +1357,9 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.2-codex)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.75e-06,
-      "output": 1.4e-05,
-      "cacheRead": 1.75e-07,
+      "input": 0.00000175,
+      "output": 0.000014,
+      "cacheRead": 1.75e-7,
       "cacheWrite": null
     }
   },
@@ -1369,13 +1369,13 @@
     "matchPattern": "(?i)^(openai\\/)?(gpt-5\\.3-codex)(-[\\d-]+)?$",
     "provider": "openai",
     "prices": {
-      "input": 1.75e-06,
-      "output": 1.4e-05,
-      "cacheRead": 1.75e-07,
+      "input": 0.00000175,
+      "output": 0.000014,
+      "cacheRead": 1.75e-7,
       "cacheWrite": null,
-      "priorityInput": 3.5e-06,
-      "priorityOutput": 2.8e-05,
-      "priorityCacheRead": 3.5e-07
+      "priorityInput": 0.0000035,
+      "priorityOutput": 0.000028,
+      "priorityCacheRead": 3.5e-7
     }
   },
   {
@@ -1384,9 +1384,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.8-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-07,
-      "output": 3.75e-06,
-      "cacheRead": 7.5e-08,
+      "input": 7.5e-7,
+      "output": 0.00000375,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1396,9 +1396,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-4-hydrogen$",
     "provider": "google",
     "prices": {
-      "input": 1.5e-06,
-      "output": 7.5e-06,
-      "cacheRead": 7.5e-08,
+      "input": 0.0000015,
+      "output": 0.0000075,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1408,8 +1408,8 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.8-live(-extended-thinking)?(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-07,
-      "output": 1.2e-05,
+      "input": 7.5e-7,
+      "output": 0.000012,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1420,9 +1420,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.7-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-07,
-      "output": 3.75e-06,
-      "cacheRead": 7.5e-08,
+      "input": 7.5e-7,
+      "output": 0.00000375,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1432,9 +1432,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-4-neon$",
     "provider": "google",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 1.5e-07,
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 1.5e-7,
       "cacheWrite": null
     }
   },
@@ -1444,9 +1444,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.6-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-07,
-      "output": 3.75e-06,
-      "cacheRead": 7.5e-08,
+      "input": 7.5e-7,
+      "output": 0.00000375,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1456,9 +1456,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-4-argon$",
     "provider": "google",
     "prices": {
-      "input": 4e-06,
-      "output": 2e-05,
-      "cacheRead": 2e-07,
+      "input": 0.000004,
+      "output": 0.00002,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -1468,9 +1468,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.5-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1.5e-06,
-      "output": 9e-06,
-      "cacheRead": 1.5e-07,
+      "input": 0.0000015,
+      "output": 0.000009,
+      "cacheRead": 1.5e-7,
       "cacheWrite": null
     }
   },
@@ -1480,9 +1480,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-4-carbon$",
     "provider": "google",
     "prices": {
-      "input": 4e-06,
-      "output": 2e-05,
-      "cacheRead": 2e-07,
+      "input": 0.000004,
+      "output": 0.00002,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -1492,9 +1492,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.5-flash-lite(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 3e-07,
-      "output": 2.5e-06,
-      "cacheRead": 3e-08,
+      "input": 3e-7,
+      "output": 0.0000025,
+      "cacheRead": 3e-8,
       "cacheWrite": null
     }
   },
@@ -1504,9 +1504,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.1-pro-preview(-customtools)?(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 2e-06,
-      "output": 1.2e-05,
-      "cacheRead": 2e-07,
+      "input": 0.000002,
+      "output": 0.000012,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -1516,9 +1516,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.1-flash-lite(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 2.5e-07,
-      "output": 1.5e-06,
-      "cacheRead": 2.5e-08,
+      "input": 2.5e-7,
+      "output": 0.0000015,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null
     }
   },
@@ -1528,9 +1528,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3\\.1-flash-lite-preview(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 2.5e-07,
-      "output": 1.5e-06,
-      "cacheRead": 2.5e-08,
+      "input": 2.5e-7,
+      "output": 0.0000015,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null
     }
   },
@@ -1540,9 +1540,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-3-flash(-preview)?(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 5e-07,
-      "output": 3e-06,
-      "cacheRead": 5e-08,
+      "input": 5e-7,
+      "output": 0.000003,
+      "cacheRead": 5e-8,
       "cacheWrite": null
     }
   },
@@ -1552,9 +1552,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.5-pro(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
-      "cacheRead": 1.25e-07,
+      "input": 0.00000125,
+      "output": 0.00001,
+      "cacheRead": 1.25e-7,
       "cacheWrite": null
     }
   },
@@ -1564,9 +1564,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.5-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 3e-07,
-      "output": 2.5e-06,
-      "cacheRead": 3e-08,
+      "input": 3e-7,
+      "output": 0.0000025,
+      "cacheRead": 3e-8,
       "cacheWrite": null
     }
   },
@@ -1576,9 +1576,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.5-flash-lite(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1e-07,
-      "output": 4e-07,
-      "cacheRead": 1e-08,
+      "input": 1e-7,
+      "output": 4e-7,
+      "cacheRead": 1e-8,
       "cacheWrite": null
     }
   },
@@ -1588,9 +1588,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.5-flash-lite-preview(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1e-07,
-      "output": 4e-07,
-      "cacheRead": 1e-08,
+      "input": 1e-7,
+      "output": 4e-7,
+      "cacheRead": 1e-8,
       "cacheWrite": null
     }
   },
@@ -1600,8 +1600,8 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.5-computer-use-preview(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1.25e-06,
-      "output": 1e-05,
+      "input": 0.00000125,
+      "output": 0.00001,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1612,9 +1612,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-robotics-er-2-preview$",
     "provider": "google",
     "prices": {
-      "input": 1e-06,
-      "output": 5e-06,
-      "cacheRead": 1e-07,
+      "input": 0.000001,
+      "output": 0.000005,
+      "cacheRead": 1e-7,
       "cacheWrite": null
     }
   },
@@ -1624,8 +1624,8 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-robotics-er-2-streaming-preview$",
     "provider": "google",
     "prices": {
-      "input": 1e-06,
-      "output": 5e-06,
+      "input": 0.000001,
+      "output": 0.000005,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1636,8 +1636,8 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-robotics-er-1\\.6-preview(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1e-06,
-      "output": 5e-06,
+      "input": 0.000001,
+      "output": 0.000005,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1648,9 +1648,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.0-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1e-07,
-      "output": 4e-07,
-      "cacheRead": 2.5e-08,
+      "input": 1e-7,
+      "output": 4e-7,
+      "cacheRead": 2.5e-8,
       "cacheWrite": null
     }
   },
@@ -1660,8 +1660,8 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-2\\.0-flash-lite(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-08,
-      "output": 3e-07,
+      "input": 7.5e-8,
+      "output": 3e-7,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1672,9 +1672,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-1\\.5-flash(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 7.5e-08,
-      "output": 3e-07,
-      "cacheRead": 1.875e-08,
+      "input": 7.5e-8,
+      "output": 3e-7,
+      "cacheRead": 1.875e-8,
       "cacheWrite": null
     }
   },
@@ -1684,9 +1684,9 @@
     "matchPattern": "(?i)^(google\\/|models\\/)?gemini-1\\.5-pro(-[\\d-]+)?$",
     "provider": "google",
     "prices": {
-      "input": 1.25e-06,
-      "output": 5e-06,
-      "cacheRead": 3.125e-07,
+      "input": 0.00000125,
+      "output": 0.000005,
+      "cacheRead": 3.125e-7,
       "cacheWrite": null
     }
   },
@@ -1696,9 +1696,9 @@
     "matchPattern": "(?i)^(deepseek\\/)?(deepseek-flash|deepseek-v4-flash|deepseek-chat|deepseek-reasoner)(-[\\d-]+)?$",
     "provider": "deepseek",
     "prices": {
-      "input": 1.5e-07,
-      "output": 6e-07,
-      "cacheRead": 3e-09,
+      "input": 1.5e-7,
+      "output": 6e-7,
+      "cacheRead": 3e-9,
       "cacheWrite": null
     }
   },
@@ -1708,9 +1708,9 @@
     "matchPattern": "(?i)^(deepseek\\/)?deepseek-v4-pro(-[\\d-]+)?$",
     "provider": "deepseek",
     "prices": {
-      "input": 6.6e-07,
-      "output": 1.98e-06,
-      "cacheRead": 2.2e-08,
+      "input": 6.6e-7,
+      "output": 0.00000198,
+      "cacheRead": 2.2e-8,
       "cacheWrite": null
     }
   },
@@ -1720,9 +1720,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5[.-]4$",
     "provider": "zai",
     "prices": {
-      "input": 1.4e-06,
-      "output": 4.4e-06,
-      "cacheRead": 2.6e-07,
+      "input": 0.0000014,
+      "output": 0.0000044,
+      "cacheRead": 2.6e-7,
       "cacheWrite": null
     }
   },
@@ -1732,9 +1732,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-5[.-]3$",
     "provider": "zai",
     "prices": {
-      "input": 1.4e-06,
-      "output": 4.4e-06,
-      "cacheRead": 2.6e-07,
+      "input": 0.0000014,
+      "output": 0.0000044,
+      "cacheRead": 2.6e-7,
       "cacheWrite": null
     }
   },
@@ -1744,9 +1744,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-5[.-]3-flash$",
     "provider": "zai",
     "prices": {
-      "input": 1.5e-07,
-      "output": 5e-07,
-      "cacheRead": 3e-08,
+      "input": 1.5e-7,
+      "output": 5e-7,
+      "cacheRead": 3e-8,
       "cacheWrite": null
     }
   },
@@ -1756,9 +1756,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5[.-]3-flashx$",
     "provider": "zai",
     "prices": {
-      "input": 3.7e-07,
-      "output": 1.25e-06,
-      "cacheRead": 7.5e-08,
+      "input": 3.7e-7,
+      "output": 0.00000125,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1768,9 +1768,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5[.-]3-flashx-legal$",
     "provider": "zai",
     "prices": {
-      "input": 3.7e-07,
-      "output": 1.25e-06,
-      "cacheRead": 7.5e-08,
+      "input": 3.7e-7,
+      "output": 0.00000125,
+      "cacheRead": 7.5e-8,
       "cacheWrite": null
     }
   },
@@ -1780,9 +1780,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-5[.-]2(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 1.4e-06,
-      "output": 4.4e-06,
-      "cacheRead": 2.6e-07,
+      "input": 0.0000014,
+      "output": 0.0000044,
+      "cacheRead": 2.6e-7,
       "cacheWrite": null
     }
   },
@@ -1792,9 +1792,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5[.-]1(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 1.4e-06,
-      "output": 4.4e-06,
-      "cacheRead": 2.6e-07,
+      "input": 0.0000014,
+      "output": 0.0000044,
+      "cacheRead": 2.6e-7,
       "cacheWrite": null
     }
   },
@@ -1804,9 +1804,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5(-\\d{4})?$",
     "provider": "zai",
     "prices": {
-      "input": 1e-06,
-      "output": 3.2e-06,
-      "cacheRead": 2e-07,
+      "input": 0.000001,
+      "output": 0.0000032,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -1816,9 +1816,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-5-turbo(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 1.2e-06,
-      "output": 4e-06,
-      "cacheRead": 2.4e-07,
+      "input": 0.0000012,
+      "output": 0.000004,
+      "cacheRead": 2.4e-7,
       "cacheWrite": null
     }
   },
@@ -1828,9 +1828,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/|zai\\.)?glm-4\\.7(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 6e-07,
-      "output": 2.2e-06,
-      "cacheRead": 1.1e-07,
+      "input": 6e-7,
+      "output": 0.0000022,
+      "cacheRead": 1.1e-7,
       "cacheWrite": null
     }
   },
@@ -1840,9 +1840,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4\\.7-flashx$",
     "provider": "zai",
     "prices": {
-      "input": 7e-08,
-      "output": 4e-07,
-      "cacheRead": 1e-08,
+      "input": 7e-8,
+      "output": 4e-7,
+      "cacheRead": 1e-8,
       "cacheWrite": null
     }
   },
@@ -1864,9 +1864,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4\\.6(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 6e-07,
-      "output": 2.2e-06,
-      "cacheRead": 1.1e-07,
+      "input": 6e-7,
+      "output": 0.0000022,
+      "cacheRead": 1.1e-7,
       "cacheWrite": null
     }
   },
@@ -1876,9 +1876,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-4\\.6v$",
     "provider": "zai",
     "prices": {
-      "input": 3e-07,
-      "output": 9e-07,
-      "cacheRead": 5e-08,
+      "input": 3e-7,
+      "output": 9e-7,
+      "cacheRead": 5e-8,
       "cacheWrite": null
     }
   },
@@ -1900,9 +1900,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4[.-]6v-flashx$",
     "provider": "zai",
     "prices": {
-      "input": 4e-08,
-      "output": 4e-07,
-      "cacheRead": 4e-09,
+      "input": 4e-8,
+      "output": 4e-7,
+      "cacheRead": 4e-9,
       "cacheWrite": null
     }
   },
@@ -1912,9 +1912,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4\\.5(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 6e-07,
-      "output": 2.2e-06,
-      "cacheRead": 1.1e-07,
+      "input": 6e-7,
+      "output": 0.0000022,
+      "cacheRead": 1.1e-7,
       "cacheWrite": null
     }
   },
@@ -1924,9 +1924,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4\\.5-x$",
     "provider": "zai",
     "prices": {
-      "input": 2.2e-06,
-      "output": 8.9e-06,
-      "cacheRead": 4.5e-07,
+      "input": 0.0000022,
+      "output": 0.0000089,
+      "cacheRead": 4.5e-7,
       "cacheWrite": null
     }
   },
@@ -1936,9 +1936,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-4\\.5v$",
     "provider": "zai",
     "prices": {
-      "input": 6e-07,
-      "output": 1.8e-06,
-      "cacheRead": 1.1e-07,
+      "input": 6e-7,
+      "output": 0.0000018,
+      "cacheRead": 1.1e-7,
       "cacheWrite": null
     }
   },
@@ -1948,9 +1948,9 @@
     "matchPattern": "(?i)^(zai\\/|z-ai\\/)?glm-4\\.5-air(-[\\d-]+)?$",
     "provider": "zai",
     "prices": {
-      "input": 2e-07,
-      "output": 1.1e-06,
-      "cacheRead": 3e-08,
+      "input": 2e-7,
+      "output": 0.0000011,
+      "cacheRead": 3e-8,
       "cacheWrite": null
     }
   },
@@ -1960,9 +1960,9 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4\\.5-airx$",
     "provider": "zai",
     "prices": {
-      "input": 1.1e-06,
-      "output": 4.5e-06,
-      "cacheRead": 2.2e-07,
+      "input": 0.0000011,
+      "output": 0.0000045,
+      "cacheRead": 2.2e-7,
       "cacheWrite": null
     }
   },
@@ -1984,8 +1984,8 @@
     "matchPattern": "(?i)^(zai\\/)?glm-4-32b-0414-128k$",
     "provider": "zai",
     "prices": {
-      "input": 1e-07,
-      "output": 1e-07,
+      "input": 1e-7,
+      "output": 1e-7,
       "cacheRead": null,
       "cacheWrite": null
     }
@@ -1996,11 +1996,11 @@
     "matchPattern": "(?i)^(moonshot\\/)?kimi-k3(-[\\d-]+)?$",
     "provider": "moonshot",
     "prices": {
-      "input": 3e-06,
-      "output": 1.5e-05,
-      "cacheRead": 3e-07,
-      "cacheWrite": 3e-06,
-      "cacheWrite1h": 6e-06
+      "input": 0.000003,
+      "output": 0.000015,
+      "cacheRead": 3e-7,
+      "cacheWrite": 0.000003,
+      "cacheWrite1h": 0.000006
     }
   },
   {
@@ -2009,11 +2009,11 @@
     "matchPattern": "(?i)^(moonshot\\/)?kimi-k3[.-]1-pro$",
     "provider": "moonshot",
     "prices": {
-      "input": 2e-06,
-      "output": 1e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 2e-06,
-      "cacheWrite1h": 4e-06
+      "input": 0.000002,
+      "output": 0.00001,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.000002,
+      "cacheWrite1h": 0.000004
     }
   },
   {
@@ -2022,9 +2022,9 @@
     "matchPattern": "(?i)^(xai\\/|x-ai\\/)?grok-4[.-]3(-latest)?$",
     "provider": "xai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 2.5e-06,
-      "cacheRead": 2e-07,
+      "input": 0.00000125,
+      "output": 0.0000025,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -2034,9 +2034,9 @@
     "matchPattern": "(?i)^(xai\\/|x-ai\\/)?grok-4[.-]5(-latest)?$",
     "provider": "xai",
     "prices": {
-      "input": 2e-06,
-      "output": 6e-06,
-      "cacheRead": 3e-07,
+      "input": 0.000002,
+      "output": 0.000006,
+      "cacheRead": 3e-7,
       "cacheWrite": null
     }
   },
@@ -2046,9 +2046,9 @@
     "matchPattern": "(?i)^(xai\\/|x-ai\\/|global\\.xai\\.)?grok-4[.-]6(-[\\d-]+|-latest)?$",
     "provider": "xai",
     "prices": {
-      "input": 2e-06,
-      "output": 6e-06,
-      "cacheRead": 5e-07,
+      "input": 0.000002,
+      "output": 0.000006,
+      "cacheRead": 5e-7,
       "cacheWrite": null
     }
   },
@@ -2058,9 +2058,9 @@
     "matchPattern": "(?i)^(xai\\/|x-ai\\/|global\\.xai\\.)?grok-4[.-]7(-[\\d-]+|-latest)?$",
     "provider": "xai",
     "prices": {
-      "input": 2e-06,
-      "output": 6e-06,
-      "cacheRead": 5e-07,
+      "input": 0.000002,
+      "output": 0.000006,
+      "cacheRead": 5e-7,
       "cacheWrite": null
     }
   },
@@ -2070,9 +2070,9 @@
     "matchPattern": "(?i)^(moonshot\\/|moonshotai\\/)?kimi-k2\\.6(-[\\d-]+)?$",
     "provider": "moonshot",
     "prices": {
-      "input": 9.5e-07,
-      "output": 4e-06,
-      "cacheRead": 1.6e-07,
+      "input": 9.5e-7,
+      "output": 0.000004,
+      "cacheRead": 1.6e-7,
       "cacheWrite": null
     }
   },
@@ -2082,11 +2082,11 @@
     "matchPattern": "(?i)^(moonshot\\/)?kimi-k3[.-]1-pro-highspeed$",
     "provider": "moonshot",
     "prices": {
-      "input": 4e-06,
-      "output": 2e-05,
-      "cacheRead": 2e-07,
-      "cacheWrite": 4e-06,
-      "cacheWrite1h": 8e-06
+      "input": 0.000004,
+      "output": 0.00002,
+      "cacheRead": 2e-7,
+      "cacheWrite": 0.000004,
+      "cacheWrite1h": 0.000008
     }
   },
   {
@@ -2095,9 +2095,9 @@
     "matchPattern": "(?i)^((xai\\/)?grok-4[.-]20(-[a-z0-9-]+)?|x-ai\\/grok-4\\.20)$",
     "provider": "xai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 2.5e-06,
-      "cacheRead": 2e-07,
+      "input": 0.00000125,
+      "output": 0.0000025,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -2107,9 +2107,9 @@
     "matchPattern": "(?i)^(xai\\/)?grok-4(-\\d{4})?$",
     "provider": "xai",
     "prices": {
-      "input": 1.25e-06,
-      "output": 2.5e-06,
-      "cacheRead": 2e-07,
+      "input": 0.00000125,
+      "output": 0.0000025,
+      "cacheRead": 2e-7,
       "cacheWrite": null
     }
   },
@@ -2119,7 +2119,7 @@
     "matchPattern": "(?i)^jev-1\\.13\\.0(-[\\w-]+)?$",
     "provider": "typesafe",
     "prices": {
-      "input": 4.2e-08,
+      "input": 4.2e-8,
       "output": 0,
       "cacheRead": null,
       "cacheWrite": null
