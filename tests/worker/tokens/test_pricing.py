@@ -2476,5 +2476,7 @@ def test_gpt_5_mini_service_tier_pricing_and_fallbacks(real_cache):
     assert cost_from_buckets(prices, buckets, service_tier="flex") == pytest.approx(1.125)
     # Missing tier rate falls back to Standard
     no_tier_prices = {"input": 2.5e-07, "output": 2e-06}
-    assert cost_from_buckets(no_tier_prices, buckets, service_tier="priority") == pytest.approx(2.25)
+    assert cost_from_buckets(no_tier_prices, buckets, service_tier="priority") == pytest.approx(
+        2.25
+    )
     assert cost_from_buckets(no_tier_prices, buckets, service_tier="flex") == pytest.approx(2.25)
